@@ -1,0 +1,63 @@
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\appsettings.json
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.simpleAPI.staticwebassets.endpoints.json
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.simpleAPI.exe
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.simpleAPI.deps.json
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.simpleAPI.runtimeconfig.json
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.simpleAPI.dll
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.simpleAPI.pdb
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.csproj.AssemblyReference.cache
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.AssemblyInfoInputs.cache
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.AssemblyInfo.cs
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.csproj.CoreCompileInputs.cache
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\scopedcss\bundle\SCleanArchitecture.simpleAPI.styles.css
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.dll
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\refint\SCleanArchitecture.simpleAPI.dll
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.pdb
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.simpleAPI.genruntimeconfig.cache
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\ref\SCleanArchitecture.simpleAPI.dll
+D:\CsharpOrg\3A Tech\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanAr.478EDAE3.Up2Date
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\appsettings.Development.json
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\appsettings.json
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.SimpleAPI.exe
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.SimpleAPI.deps.json
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.SimpleAPI.runtimeconfig.json
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.SimpleAPI.dll
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\SCleanArchitecture.SimpleAPI.pdb
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.csproj.AssemblyReference.cache
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.AssemblyInfoInputs.cache
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.AssemblyInfo.cs
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.csproj.CoreCompileInputs.cache
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets\msbuild.SCleanArchitecture.SimpleAPI.Microsoft.AspNetCore.StaticWebAssets.props
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.SCleanArchitecture.SimpleAPI.props
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.SCleanArchitecture.SimpleAPI.props
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.SCleanArchitecture.SimpleAPI.props
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\staticwebassets.pack.json
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\scopedcss\bundle\SCleanArchitecture.SimpleAPI.styles.css
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanAr.478EDAE3.Up2Date
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.dll
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\refint\SCleanArchitecture.SimpleAPI.dll
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.pdb
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\SCleanArchitecture.SimpleAPI.genruntimeconfig.cache
+D:\CleanArchitecture\CleanArchitecture\SCleanArchitecture.impleAPI\obj\Debug\net8.0\ref\SCleanArchitecture.SimpleAPI.dll

@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "SCleanArchitecture.SimpleAPI.Controllers.UserController",
+    "Method": "AddUser",
+    "RelativePath": "users",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userRequestDto",
+        "Type": "SCleanArchitecture.SimpleAPI.Application.DTOs.AddUserRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
